@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>CodeNest Technologies</title>
+</head>
+<body>
+    
+
+    <!-- Bootstrap Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-primary">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <img src="pictures/new.png" alt="Logo" height="50">
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button 
+            class="navbar-toggler" 
+            type="button" 
+            data-bs-toggle="collapse" 
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navlinks navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">Services</a>
+                </li>
+
+<!--                 <li class="nav-item">
+                    <a class="nav-link" href="#team">Team</a>
+                </li> -->
+
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-success rounded" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+
+    <main>
+
+        <section class="hero-section">
+            <div class="container">
+                <div class="row min-vh-100 align-items-center g-5 py-5">
+
+                    <!-- Hero Image -->
+                    <div class="col-12 col-lg-6 order-1 order-lg-2">
+                        <div class="hero-image">
+                            <img 
+                                src="pictures/hero1.avif" 
+                                alt="CodeNest Technologies"
+                                class="img-fluid rounded-4 shadow-lg"
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Hero Content -->
+                    <div class="col-12 col-lg-6 order-2 order-lg-1">
+                
+
+                        <h1 class="display-3 fw-bold text-black mb-4">
+                            CodeNest Technologies
+                        </h1>
+
+                        <p class="lead text-white mb-4">
+                            CodeNest Technologies is a team of passionate developers
+                            creating innovative digital solutions that help businesses
+                            grow and succeed in the digital world.
+                        </p>
+
+                        <div class="d-flex flex-column flex-sm-row gap-3">
+                            <a href="#contact" class="btn btn-success btn-lg px-4">
+                                Contact Us
+                            </a>
+
+                            <a href="#services" class="btn btn-outline-light btn-lg px-4">
+                                Our Services
+                            </a>
+                        </div>
+
+                    
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="about" class="about-section">
+
+            <div class="container">
+
+                <div class="heading">
+                    <h1 class="p-3">ABOUT <span>US</span></h1>
+                    <!-- <div class="line" style="width: 70px; height: 4px; background-color: white;"></div> -->
+                </div>
+
+                <div class="row">
+
+                   <div class="col-sm-7 p-3 d-flex justify-content-center align-items-center">
+
+                    <div class="about-text">
+                        <p class="text-light lead ">
+                            CodeNest Technologies is a leading software development company that specializes in creating innovative solutions for businesses of all sizes. Our team of experienced developers, designers, and project managers work closely with clients to understand their unique needs and deliver customized software solutions that drive growth and success.
+                        </p>
+
+                        <i class="fa-brands fa-github"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-linkedin"></i>
+                    </div>
+
+                   </div>
+
+                   <div class="col-sm-5 p-3">
+                    <img class="abt_img rounded img-fluid" src="pictures/programming-background.avif">
+                   </div>
+
+                </div>
+
+                
+            </div>
+        </section>
+
+        <!--services section-->
+        <section class="services-section" id="services">
+
+            <div class="container">
+                <div class="row">
+                    <h1 class="heading mb-5 text-center text-white pt-4">OUR SERVICES</h1>
+                </div>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100 bg-primary">
+                            <div class="card-body text-center">
+                                <div class="fs-1 mb-3">
+                                    <i class="fa-solid fa-globe"></i>
+                                </div>
+                                <h3 class="card-title text-warning mb-4">Web Development</h3>
+                                <ul class="ps-4">
+                                    <li>Web Design & Development</li>
+                                    <li>Web Hosting</li>
+                                    <li>PHP MySQL integration</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100 bg-primary">
+                            <div class="card-body text-center">
+                                <div class="fs-1 mb-3">
+                                    <i class="fa-solid fa-code "></i>
+                                </div>
+                                <h3 class="card-title text-warning mb-4">Software Development</h3>
+                                <ul class="ps-4">
+                                    <li>Custom enterprise software</li>
+                                    <li>API integration & modernization</li>
+                                    <li>Mobile App Development</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card shadow-sm h-100 bg-primary">
+                            <div class="card-body text-center">
+                                <div class="fs-1 mb-3">
+                                    <i class="fas fa-hammer "></i>
+                                </div>
+                                <h3 class="card-title text-warning mb-4">Building & Maintenance</h3>
+                                <ul class="ps-4">
+                                    <li>Website Maintenance</li>
+                                    <li>Cloud services</li>
+                                    <li>System upgrades/updates</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+        </section>
+
+        <!-- Contact section -->
+         <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="contact-header">
+                    <h1 class="mb-5 pt-4 text-center text-white">Get In Touch</h1>
+                </div>
+
+                <form action="">
+                    <div class="mb-3">
+                        <input type="text" placeholder="Your name" class="form-control p-2 border-0 bg-primary">
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="text" placeholder="Your email" class=" form-control p-2 border-0 bg-primary">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <textarea name="message" id="message" placeholder="Send us a message" class=" bg-primary form-control p-2 border-0"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">Submit</button>
+
+                </form>
+
+            </div>
+         </section>
+
+    </main>
+
+    <footer class="bg-primary py-4 pt-3">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <h5 class="text-white">CodeNest Technologies</h5>
+                    <p>Software solutions for the future</p>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <h5 class="text-white">Contact</h5>
+                    <p class="mb-1"><i class="fa-solid fa-envelope"></i> wethuinfo@tech.com</p>
+                    <p class="mb-1"><i class="fa-solid fa-phone"></i> (+268) 7966 3920 || 7828 9723</p>
+                    <p class="mb-1"><i class="fa-solid fa-location-crosshairs"></i> Matsapha, Kwaluseni</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="text-center">
+                <p class="mb-0">
+                    &copy; 2026 CodeNest Technologies. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

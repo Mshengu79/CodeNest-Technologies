@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: blue;
+    overflow-x: hidden;
+    padding-top: 72px;
+}
+html {overflow-x: hidden;}
+nav {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1030;
+}
+
+section[id] {
+    scroll-margin-top: 5rem;
+}
+
+.navbar img {
+    width: 80px;
+    border-radius: 10px;
+}
+
+.navlinks li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+    color: aqua;
+}
+
+/*----------------------Hero Section-----------------------------*/
+.hero-section {
+    width: 100%;
+    padding: clamp(2rem, 6vw, 5rem) 0;
+}
+
+.hero-section .container-md {
+    padding-top: 40px;
+}
+
+/*--------------------About Section---------------------------------*/
+.about-section {
+    background-color: royalblue;
+}
+.heading {
+    text-align: center;
+}
+
+span {
+    color: white;
+}
+
+.abt_img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.abt_img:hover {
+    transform: scale(1.05);
+}
+
+/*---------------------- Services section ----------------------------*/
+/* .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+} */
+
+/* .service-card {
+    background: royalblue;
+    border-radius: 30px;
+    overflow: hidden;
+    transition: var(--transition);
+    position: relative;
+    z-index: 1;
+    padding: 30px;
+} */
+.services-section {
+    padding-bottom: 20px;
+}
+.contact-section {
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        padding: 0.75rem 0;
+    }
+
+    .navlinks li {
+        margin: 0;
+    }
+
+    .navlinks .nav-link {
+        padding: 0.7rem 0;
+    }
+
+    .navlinks .btn {
+        margin-top: 0.5rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    body {
+        padding-top: 66px;
+    }
+
+    .hero-section .row {
+        min-height: auto !important;
+    }
+
+    .hero-section h1 {
+        font-size: clamp(2rem, 10vw, 3rem);
+    }
+
+    .hero-section .btn {
+        width: 100%;
+    }
+
+    .about-section,
+    .services-section {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}

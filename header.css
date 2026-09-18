@@ -1,0 +1,132 @@
+.navbar{
+    /*background: var(--color-background);*/
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0;
+    background-color: #084190;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navdiv{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+}
+
+/*logo*/
+.logo img{
+    width: 65px;
+    margin-top: 5px;
+    border-radius: 50%;
+}
+
+/*Nav links*/
+li{
+    list-style: none;
+    display: inline-block;
+}
+
+li a{
+    font-weight: bold;
+    color: whitesmoke;
+    margin-right: 30px;
+}
+
+li a:hover{
+    /*color: var(--color-primary-hover);
+    text-decoration: underline; */
+   /* background-color: rgb(245, 246, 246); */
+   background-color: #2BB6A3;
+}
+
+/* contact button*/
+.btn a{
+    color: var(--color-surface);
+    font-weight: bold;
+}
+#btn a{font-weight: bold;}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 6px;
+}
+
+.hamburger span {
+    width: 28px;
+    height: 3px;
+    background-color: whitesmoke;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(8px, 8px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Responsive Navigation */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #063d7a;
+        flex-direction: column !important;
+        padding: 20px 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    }
+
+    .nav-menu.active {
+        max-height: 400px;
+    }
+
+    .nav-menu li {
+        display: block;
+        padding: 12px 20px;
+    }
+
+    .nav-menu li a {
+        margin-right: 0;
+        color: whitesmoke;
+        display: block;
+    }
+
+    .nav-menu li a:hover {
+        background-color: #2BB6A3;
+        padding-left: 10px;
+        transition: padding-left 0.2s ease;
+    }
+
+    .nav-menu .btn {
+        margin: 10px 20px;
+        display: block;
+        width: calc(100% - 40px);
+    }
+
+    .nav-menu .btn a {
+        margin-right: 0;
+    }
+}
